@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Walter Marín 👋
 
-<!--
-**WmapR/WmapR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 University-trained Programmer | Software Developer
 
-Here are some ideas to get you started:
+💻 I develop desktop, web, and mobile applications focused on business management, automation, and digital transformation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ **Tech Stack:** Python, FastAPI, React, PostgreSQL, SQLite, SQL, Kotlin, Git, GitHub, and Docker.
+
+🚀 **Areas of Interest:** Backend Development, ERP Systems, Business Automation, Full Stack Development, and Data Solutions.
+
+🌎 Based in Argentina | Open to Remote Opportunities
+
+🌐 [Portfolio](https://wmsisoluciones.net)
+
+💼 [LinkedIn](https://www.linkedin.com/in/wmsiwaltermarin/)
